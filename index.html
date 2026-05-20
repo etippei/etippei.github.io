@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>AI Tool Hub | Best AI Tools & Affiliate Reviews</title>
+    <meta name="description" content="Curated high-commission AI tools, daily AI news, and money-making guides. Exclusive discounts via our affiliate links.">
+    <meta name="keywords" content="AI tools, affiliate marketing, Jasper AI, Surfer SEO, Tabnine, Copy.ai, Rytr, Synthesia, make money online">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://yourdomain.com">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="AI Tool Hub | Best AI Tools & Affiliate Reviews">
+    <meta property="og:description" content="Curated high-commission AI tools, daily AI news, and money-making guides.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com">
+    
+    <!-- Google AdSense - DISABLED -->
+    <!-- <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX"> -->
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-primary: #f9fafc;
+            --bg-card: #ffffff;
+            --text-primary: #1e293b;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent: #4f46e5;
+            --accent-hover: #4338ca;
+            --border: #eef2f6;
+            --shadow: 0 4px 12px rgba(0,0,0,0.04);
+            --shadow-hover: 0 20px 30px -12px rgba(0,0,0,0.12);
+            --success: #10b981;
+            --warning: #f59e0b;
+        }
+        [data-theme="dark"] {
+            --bg-primary: #0f172a;
+            --bg-card: #1e293b;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --accent: #818cf8;
+            --accent-hover: #6366f1;
+            --border: #334155;
+        }
+        body { font-family: 'Inter', sans-serif; background: var(--bg-primary); color: var(--text-primary); transition: background 0.3s, color 0.2s; line-height: 1.5; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { background: var(--bg-card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; padding: 12px 0; }
+        .nav-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+        .logo-area { display: flex; align-items: center; gap: 10px; }
+        .logo-icon { font-size: 28px; background: linear-gradient(135deg, #4f46e5, #0ea5e9); background-clip: text; -webkit-background-clip: text; color: transparent; }
+        .logo-text { font-weight: 800; font-size: 1.4rem; background: linear-gradient(135deg, var(--text-primary), var(--accent)); background-clip: text; -webkit-background-clip: text; color: transparent; }
+        .right-actions { display: flex; align-items: center; gap: 16px; }
+        .theme-btn { background: var(--bg-primary); border: 1px solid var(--border); padding: 8px 16px; border-radius: 40px; cursor: pointer; font-size: 0.8rem; color: var(--text-secondary); transition: 0.2s; }
+        .theme-btn:hover { background: var(--border); transform: scale(0.98); }
+        .hero { text-align: center; padding: 40px 0 20px; }
+        .hero h1 { font-size: 2rem; font-weight: 800; background: linear-gradient(135deg, #4f46e5, #10b981); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 16px; }
+        .hero p { font-size: 1rem; color: var(--text-secondary); max-width: 650px; margin: 0 auto; }
+        .money-badge { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, var(--success), #059669); color: white; padding: 6px 18px; border-radius: 40px; font-size: 0.75rem; font-weight: 600; margin-top: 16px; }
+        .ad-banner { background: linear-gradient(135deg, #fef3c7, #fde68a); border-radius: 20px; padding: 14px 20px; margin: 20px 0; text-align: center; color: #92400e; border: 1px solid #fcd34d; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+        .ad-label { font-size: 0.65rem; opacity: 0.8; background: #b45309; display: inline-block; padding: 2px 12px; border-radius: 40px; color: white; font-weight: 600; }
+        .section-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin: 30px 0 20px; }
+        .section-title { font-size: 1.5rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+        .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin: 20px 0 40px; }
+        .tool-card { background: var(--bg-card); border-radius: 24px; padding: 20px; border: 1px solid var(--border); transition: 0.3s; position: relative; }
+        .tool-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: var(--accent); }
+        .tool-icon { font-size: 2rem; margin-bottom: 12px; color: var(--accent); }
+        .tool-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; }
+        .tool-card p { color: var(--text-secondary); font-size: 0.8rem; margin-bottom: 12px; }
+        .price { font-size: 0.75rem; color: var(--accent); font-weight: 600; margin-bottom: 12px; background: var(--bg-primary); display: inline-block; padding: 4px 12px; border-radius: 40px; }
+        .tool-link { background: var(--accent); color: white; padding: 10px 16px; border-radius: 40px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 0.8rem; width: 100%; text-align: center; transition: 0.2s; }
+        .tool-link:hover { background: var(--accent-hover); transform: scale(0.98); }
+        .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; margin: 20px 0 40px; }
+        .article-card { background: var(--bg-card); border-radius: 20px; overflow: hidden; border: 1px solid var(--border); cursor: pointer; transition: 0.3s; }
+        .article-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+        .article-img { height: 120px; background: linear-gradient(135deg, #667eea, #764ba2); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.8rem; }
+        .article-content { padding: 16px; }
+        .article-meta { display: flex; gap: 10px; font-size: 0.65rem; color: var(--text-muted); margin-bottom: 8px; }
+        .article-title { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+        .article-excerpt { color: var(--text-secondary); font-size: 0.75rem; margin-bottom: 10px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        .article-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+        .read-more { color: var(--accent); text-decoration: none; font-size: 0.75rem; font-weight: 600; cursor: pointer; }
+        .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin: 30px 0 40px; }
+        .guide-card { background: var(--bg-card); border-radius: 20px; padding: 24px 20px; border: 1px solid var(--border); text-align: center; transition: 0.2s; }
+        .guide-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+        .guide-card i { font-size: 2rem; color: var(--accent); margin-bottom: 12px; }
+        .guide-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+        .guide-card p { color: var(--text-secondary); font-size: 0.8rem; }
+        .sidebar-cta { background: linear-gradient(135deg, #4f46e5, #7c3aed); border-radius: 24px; padding: 28px; margin: 30px 0 20px; text-align: center; color: white; }
+        .sidebar-cta .btn { background: white; color: #4f46e5; padding: 10px 24px; border-radius: 40px; text-decoration: none; font-weight: 600; display: inline-block; margin-top: 12px; transition: 0.2s; }
+        .sidebar-cta .btn:hover { transform: scale(1.02); background: #eef2ff; }
+        .tab-buttons { display: flex; gap: 10px; justify-content: center; margin: 20px 0 20px; flex-wrap: wrap; }
+        .tab-btn { background: none; border: none; padding: 8px 24px; font-size: 0.9rem; font-weight: 600; cursor: pointer; border-radius: 40px; color: var(--text-secondary); transition: 0.2s; background: var(--bg-card); border: 1px solid var(--border); }
+        .tab-btn.active { background: var(--accent); color: white; border-color: var(--accent); }
+        .tab-pane { display: none; animation: fadeIn 0.25s ease; }
+        .tab-pane.active-pane { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        .footer { text-align: center; padding: 32px 20px; border-top: 1px solid var(--border); margin-top: 40px; color: var(--text-muted); font-size: 0.75rem; }
+        .footer a { color: var(--accent); text-decoration: none; cursor: pointer; margin: 0 6px; }
+        @media (max-width: 720px) {
+            .nav-inner { flex-direction: column; text-align: center; }
+            .hero h1 { font-size: 1.6rem; }
+            .tools-grid, .articles-grid { grid-template-columns: 1fr; }
+            .ad-banner { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar">
+    <div class="container nav-inner">
+        <div class="logo-area">
+            <i class="fas fa-globe logo-icon"></i>
+            <span class="logo-text">AI Tool Hub</span>
+        </div>
+        <div class="right-actions">
+            <button class="theme-btn" id="darkModeToggle"><i class="fas fa-moon"></i> Dark Mode</button>
+        </div>
+    </div>
+</nav>
+<main>
+    <div class="container hero">
+        <h1>💰 Daily AI Tools That Make Money</h1>
+        <p>Curated high-commission AI affiliate programs · Exclusive discounts via our links · Earn passive income monthly</p>
+        <div class="money-badge"><i class="fas fa-chart-line"></i> Helped 1000+ users start their AI money journey</div>
+    </div>
+    
+    <div class="container">
+        <div class="ad-banner">
+            <div><span class="ad-label">🎯 Sponsored</span> <span class="ad-text">🔥 Hosting Deal: High-speed servers, $2.99/mo first year</span></div>
+            <a href="#" id="topSponsorLink" style="color:#b45309; font-weight:600; text-decoration:underline;">View Deal →</a>
+        </div>
+    </div>
+
+    <div class="container tab-buttons">
+        <button class="tab-btn active" data-tab="toolsTab">🛠️ Money Tools</button>
+        <button class="tab-btn" data-tab="articlesTab">📰 AI News</button>
+        <button class="tab-btn" data-tab="guideTab">📚 Beginner Guide</button>
+    </div>
+    
+    <div class="container tab-pane active-pane" id="toolsTab">
+        <div class="section-header">
+            <h2 class="section-title"><i class="fas fa-fire"></i> Trending AI Tools</h2>
+            <span style="color: var(--text-muted); font-size: 0.75rem;">Click to get exclusive offers</span>
+        </div>
+        <div class="tools-grid" id="toolsGrid"></div>
+    </div>
+    
+    <div class="container tab-pane" id="articlesTab">
+        <div class="section-header">
+            <h2 class="section-title"><i class="fas fa-newspaper"></i> Latest AI Money News</h2>
+            <span style="color: var(--text-muted); font-size: 0.75rem;">Daily updates · Seize opportunities</span>
+        </div>
+        <div class="articles-grid" id="articlesGrid"></div>
+    </div>
+    
+    <div class="container tab-pane" id="guideTab">
+        <div class="sidebar-cta">
+            <i class="fas fa-rocket" style="font-size: 2rem; margin-bottom: 10px;"></i>
+            <h3>🚀 How to Make Money with AI Tools?</h3>
+            <p>Join affiliate → Promote tools → Earn commissions, see first income within 4 weeks</p>
+            <a href="#" id="guideStartBtn" class="btn">Get Free Guide →</a>
+        </div>
+        <div class="guide-grid" id="guideStepsGrid"></div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 AI Tool Hub | Some links are affiliate ads, we may earn commission</p>
+        <p><a href="#" id="howToEarnBtn">📖 How to earn?</a> | <a href="#" id="contactBtn">📧 Contact</a></p>
+    </div>
+</footer>
+
+<script>
+// 6 AI tools with affiliate programs (Midjourney removed - no public affiliate program)
+const toolsData = [
+    { icon: "fas fa-pen-fancy", name: "Copy.ai", desc: "AI writing assistant for marketing content, blogs, and social media", price: "$36/mo", url: "https://www.copy.ai/?via=YOUR_ID" },
+    { icon: "fas fa-feather-alt", name: "Jasper AI", desc: "Professional AI writer for blogs, ads, emails, and long-form content", price: "$39/mo", url: "https://jasper.ai/?fpr=YOUR_ID" },
+    { icon: "fas fa-code", name: "Tabnine", desc: "AI code completion assistant for developers - supports 20+ IDEs", price: "$12/mo", url: "https://www.tabnine.com/?via=YOUR_ID" },
+    { icon: "fas fa-file-alt", name: "Rytr", desc: "Affordable AI writing assistant for blogs, emails, and social media", price: "$9/mo", url: "https://rytr.me/?via=YOUR_ID" },
+    { icon: "fas fa-chart-line", name: "Surfer SEO", desc: "AI content optimization for Google rankings - #1 SEO tool", price: "$59/mo", url: "https://surferseo.com/?via=YOUR_ID" },
+    { icon: "fas fa-video", name: "Synthesia", desc: "AI video generation from text - create professional videos in minutes", price: "$30/mo", url: "https://www.synthesia.io/?ref=YOUR_ID" }
+];
+
+let articlesData = [
+    { id: "2026-04-15-001", title: "Copy.ai vs Jasper AI: Which AI Writing Tool is Better in 2026?", date: "April 15, 2026", category: "Tool Comparison", excerpt: "In-depth comparison of two leading AI writing tools.", content: "<p>Both Copy.ai and Jasper AI are excellent AI writing tools.</p><p>Copy.ai is better for short-form content. Jasper AI excels at long-form content.</p>" },
+    { id: "2026-04-10-002", title: "How to Earn $2000/mo with AI Tool Recommendations in 2026", date: "April 10, 2026", category: "Money Guide", excerpt: "Build an AI tool review site, earn affiliate commissions up to $2000/month.", content: "<p>Affiliate marketing is one of the hottest passive income methods in 2026.</p><p>Key Steps: Choose high-commission tools, build your site, write reviews, drive traffic.</p>" },
+    { id: "2026-03-28-003", title: "Top 7 High-Commission AI Affiliate Programs (2026 Edition)", date: "March 28, 2026", category: "Money Guide", excerpt: "Curated top 7 AI affiliate programs with up to 125% commission.", content: "<p>1. Surfer SEO - 125% CPA<br>2. Rytr - 40% recurring<br>3. Jasper AI - 30-50% recurring<br>4. Copy.ai - 25-45% recurring<br>5. Tabnine - 20% recurring<br>6. Synthesia - 20% recurring</p>" },
+    { id: "2026-03-20-004", title: "Surfer SEO vs Frase.io: Which One Should You Choose in 2026?", date: "March 20, 2026", category: "Tool Comparison", excerpt: "Comparison of two leading SEO tools for 2026.", content: "<p>Surfer SEO is better for on-page optimization. Frase.io excels at content research.</p>" },
+    { id: "2026-03-05-005", title: "OpenAI Announces GPT-5: These AI Tools Will Benefit Most", date: "March 5, 2026", category: "Industry News", excerpt: "GPT-5 creates new opportunities for AI tools.", content: "<p>GPT-5 will boost AI writing, customer service, and data analysis tools.</p>" },
+    { id: "2026-02-18-006", title: "Tabnine vs GitHub Copilot: Which is Better in 2026?", date: "February 18, 2026", category: "Tool Comparison", excerpt: "Comparison of two leading AI coding assistants.", content: "<p>Tabnine offers better privacy. Copilot has better code generation quality.</p>" },
+    { id: "2026-02-10-007", title: "The Future of AI Content Creation: What's New in 2026", date: "February 10, 2026", category: "Industry News", excerpt: "Latest trends in AI content creation.", content: "<p>Multi-modal AI, real-time collaboration, lower costs are key trends.</p>" },
+    { id: "2026-02-01-008", title: "Beginner's Guide: Start Earning with AI Affiliate Marketing", date: "February 1, 2026", category: "Money Guide", excerpt: "Complete beginner's guide to AI affiliate marketing.", content: "<p>Step 1: Choose niche<br>Step 2: Build website<br>Step 3: Apply for affiliate programs<br>Step 4: Create content<br>Step 5: Drive traffic</p>" }
+];
+
+function renderTools() {
+    const grid = document.getElementById("toolsGrid");
+    if(!grid) return;
+    grid.innerHTML = toolsData.map(tool => `<div class="tool-card"><div class="tool-icon"><i class="${tool.icon}"></i></div><h3>${tool.name}</h3><p>${tool.desc}</p><div class="price">💰 ${tool.price}</div><a href="${tool.url}" target="_blank" class="tool-link" data-name="${tool.name}">Get Started →</a></div>`).join("");
+    document.querySelectorAll('.tool-link').forEach(link => link.addEventListener('click', function() { console.log(`[Affiliate Click] ${this.getAttribute('data-name')}`); }));
+}
+
+function showArticleDetail(id) {
+    const article = articlesData.find(a => a.id === id);
+    if(!article) return;
+    alert(`📖 ${article.title}\n\n${article.content.replace(/<[^>]*>/g, '')}\n\n---\n💡 Click tool links above to join affiliate programs!`);
+}
+
+function renderArticles() {
+    const grid = document.getElementById("articlesGrid");
+    if(!grid) return;
+    const sorted = [...articlesData].sort((a,b) => new Date(b.date) - new Date(a.date));
+    grid.innerHTML = sorted.map(article => `<div class="article-card" data-id="${article.id}"><div class="article-img"><i class="fas fa-chart-line"></i></div><div class="article-content"><div class="article-meta"><span><i class="far fa-calendar-alt"></i> ${article.date}</span><span><i class="fas fa-tag"></i> ${article.category}</span></div><h3 class="article-title">${escapeHtml(article.title)}</h3><p class="article-excerpt">${escapeHtml(article.excerpt)}</p><div class="article-footer"><span style="font-size:0.7rem;">📖 ${Math.ceil(article.content.length/400)} min read</span><a href="#" class="read-more" data-id="${article.id}">Read More →</a></div></div></div>`).join("");
+    document.querySelectorAll('.read-more, .article-card').forEach(el => { el.addEventListener('click', (e) => { if(e.target.classList.contains('read-more') || e.target.closest('.read-more')) { e.preventDefault(); const id = e.target.closest('.read-more')?.getAttribute('data-id'); if(id) showArticleDetail(id); } else if(el.classList.contains('article-card')) { const id = el.getAttribute('data-id'); if(id) showArticleDetail(id); } }); });
+}
+
+function escapeHtml(str) { if(!str) return ''; return str.replace(/[&<>]/g, m => m === '&' ? '&amp;' : m === '<' ? '&lt;' : '&gt;'); }
+
+function renderGuideSteps() {
+    const grid = document.getElementById("guideStepsGrid");
+    if(!grid) return;
+    grid.innerHTML = `<div class="guide-card"><i class="fas fa-search"></i><h3>Step 1: Join Affiliate Platforms</h3><p>Sign up for Impact, ShareASale, PartnerStack, or Rewardful.</p></div><div class="guide-card"><i class="fas fa-link"></i><h3>Step 2: Get Your Links</h3><p>Replace tool URLs with your unique affiliate links.</p></div><div class="guide-card"><i class="fas fa-chart-line"></i><h3>Step 3: Drive Traffic</h3><p>Use SEO, social media, and content marketing.</p></div><div class="guide-card"><i class="fas fa-dollar-sign"></i><h3>Step 4: Scale Up</h3><p>Add more tools and write comparison articles.</p></div>`;
+}
+
+function initTabs() {
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panes = { toolsTab: document.getElementById('toolsTab'), articlesTab: document.getElementById('articlesTab'), guideTab: document.getElementById('guideTab') };
+    tabs.forEach(btn => { btn.addEventListener('click', () => { const tabId = btn.getAttribute('data-tab'); Object.values(panes).forEach(p => p.classList.remove('active-pane')); if(panes[tabId]) panes[tabId].classList.add('active-pane'); tabs.forEach(b => b.classList.remove('active')); btn.classList.add('active'); }); });
+}
+
+function initDarkMode() {
+    const saved = localStorage.getItem('theme');
+    if(saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    const toggleBtn = document.getElementById('darkModeToggle');
+    toggleBtn.addEventListener('click', () => { const isDark = document.documentElement.getAttribute('data-theme') === 'dark'; if(isDark) { document.documentElement.removeAttribute('data-theme'); localStorage.setItem('theme', 'light'); toggleBtn.innerHTML = '<i class="fas fa-moon"></i> Dark Mode'; } else { document.documentElement.setAttribute('data-theme', 'dark'); localStorage.setItem('theme', 'dark'); toggleBtn.innerHTML = '<i class="fas fa-sun"></i> Light Mode'; } });
+}
+
+function initInteractions() {
+    document.getElementById('howToEarnBtn')?.addEventListener('click', (e) => { e.preventDefault(); alert("Earn commissions by promoting AI tools through your unique referral links."); });
+    document.getElementById('contactBtn')?.addEventListener('click', (e) => { e.preventDefault(); alert("Email: partner@aitoolhub.com"); });
+    document.getElementById('guideStartBtn')?.addEventListener('click', (e) => { e.preventDefault(); alert("1. Register on PartnerStack\n2. Apply for affiliate programs\n3. Get referral links\n4. Replace YOUR_ID\n5. Start earning!"); });
+    document.getElementById('topSponsorLink')?.addEventListener('click', (e) => { e.preventDefault(); alert("Replace with your hosting affiliate link."); });
+}
+
+function init() { 
+    renderTools(); 
+    renderArticles(); 
+    renderGuideSteps(); 
+    initTabs(); 
+    initDarkMode(); 
+    initInteractions(); 
+    console.log('AI Tool Hub ready | 6 tools with affiliate programs | Midjourney removed'); 
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
